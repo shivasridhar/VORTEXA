@@ -1,0 +1,5 @@
+# Large backup archive (>100 MB GitHub limit)
+expo-backup.zip
+node_modules/
+.env
+.env.*

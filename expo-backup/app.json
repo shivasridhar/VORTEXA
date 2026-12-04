@@ -6,24 +6,23 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "scheme": "medflow",
+    "scheme": "medflowguardian",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAFDF2"
+    },
     "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.medflow.guardian"
+      "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#FAFDF2",
-        "foregroundImage": "./assets/icon.png"
-      },
-      "package": "com.medflow.guardian"
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#FAFDF2"
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      "expo-router",
-      "expo-font"
-    ]
+    }
   }
 }

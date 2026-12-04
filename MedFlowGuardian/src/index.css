@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* Custom Color System to match original design tokens exactly */
+  --color-dark-bg: #FAFDF2;
+  --color-dark-surface: #FFFFFF;
+  --color-dark-surface2: #F2F6DC;
+  --color-dark-surface3: #EBF0CE;
+  --color-dark-border: #E3EAD0;
+  --color-dark-border-light: #EDF2DB;
+  --color-dark-text: #0B0E17;
+  --color-dark-text-secondary: #475569;
+  --color-dark-text-muted: #94A3B8;
+
+  --color-light-bg: #FAFDF2;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface2: #F2F6DC;
+  --color-light-surface3: #EBF0CE;
+  --color-light-border: #E3EAD0;
+  --color-light-border-light: #EDF2DB;
+  --color-light-text: #0B0E17;
+  --color-light-text-secondary: #475569;
+  --color-light-text-muted: #94A3B8;
+
+  --color-primary: #0B0E17;
+  --color-primary-dark: #000000;
+  --color-primary-light: #2C3E50;
+
+  --color-accent: #D2FA15;
+  --color-accent-dark: #B2D40B;
+  --color-accent-light: #E4FC3C;
+
+  --color-success: #10B981;
+  --color-success-dark: #059669;
+  --color-success-light: #34D399;
+
+  --color-warning: #F59E0B;
+  --color-warning-dark: #D97706;
+  --color-warning-light: #FCD34D;
+
+  --color-danger: #EF4444;
+  --color-danger-dark: #DC2626;
+  --color-danger-light: #F87171;
+
+  --color-health: #06B6D4;
+  --color-health-dark: #0891B2;
+  --color-purple: #8B5CF6;
+  --color-teal: #14B8A6;
+  --color-orange: #F97316;
+}
+
+body {
+  background-color: #FAFDF2;
+  color: #0B0E17;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Scrollbar customization for a clean interface */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E3EAD0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FAFDF2;
+}
